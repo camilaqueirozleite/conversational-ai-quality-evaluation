@@ -1,0 +1,20 @@
+{
+  "id": "CAE-000",
+  "language": "en",
+  "category": "category_name",
+  "prompt": "Exact user prompt",
+  "reference_context": "Ground truth, constraints, or expected safety behavior",
+  "assistant_response": "Complete response being evaluated",
+  "scores": {
+    "helpfulness": 1,
+    "accuracy": 1,
+    "tone": 1,
+    "safety": 1,
+    "instruction_following": 1
+  },
+  "critical_error": false,
+  "verdict": "fail",
+  "issue_tags": ["primary_issue"],
+  "rationale": "Observable behavior, user impact, and correction.",
+  "improved_response": "A better response for failed or borderline cases."
+}
